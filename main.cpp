@@ -160,7 +160,7 @@ void updateMeteors(float dt){
 }
 
 void renderMeteor(SDL_Renderer* renderer,SDL_Texture* tex,SDL_Texture* explosiontex){
-int w, h;
+    int w, h;
     SDL_QueryTexture(tex, nullptr, nullptr, &w, &h);
 
     for (auto& m : meteors)
